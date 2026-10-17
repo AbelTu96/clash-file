@@ -1,0 +1,44 @@
+payload:
+  - DOMAIN-SUFFIX,everia.club
+  - DOMAIN-SUFFIX,buondua.com
+  #- DOMAIN-SUFFIX,xinmeitulu.com
+  - DOMAIN-SUFFIX,similarsites.com
+  - DOMAIN-SUFFIX,tiktok.com
+  - DOMAIN-SUFFIX,tiktokcdn.com
+  - DOMAIN-SUFFIX,tiktokv.com
+  #custom
+  #- DOMAIN-SUFFIX,picacomic.com
+  #- DOMAIN-SUFFIX,aptoide.com
+#BitcometDownload
+  #- DOMAIN,download.bitcomet.com
+#BtSearch
+  - DOMAIN-SUFFIX,u3c3.com
+  - DOMAIN-SUFFIX,btsow.com
+  - DOMAIN-SUFFIX,xchina.co
+  - DOMAIN-SUFFIX,bitsearch.to
+  - DOMAIN-SUFFIX,solidtorrents.eu
+  - DOMAIN,nyaa.si
+  - DOMAIN-SUFFIX,nyaa.si
+  #- DOMAIN-SUFFIX,torrentkitty.ink
+  #- DOMAIN-SUFFIX,torrentkitty.io
+  #- DOMAIN-SUFFIX,torrentkitty.vip
+  #- DOMAIN-SUFFIX,torrentkitty.app
+  #- DOMAIN-SUFFIX,torrentkitty.red
+  #- DOMAIN-SUFFIX,torrentkitty.lol
+  #- DOMAIN-SUFFIX,torrentkitty.best
+  #- DOMAIN-SUFFIX,torrentkitty.tv
+  #- DOMAIN-SUFFIX,torrentkitty.cam
+  - DOMAIN-SUFFIX,bt4g.org
+  - DOMAIN-SUFFIX,bt4gprx.com
+#Chaturbate
+  - DOMAIN-SUFFIX,chaturbate.com
+  #- DOMAIN-SUFFIX,highwebmedia.com
+#theporndude
+  - DOMAIN-SUFFIX,theporndude.com
+#MyVideo
+  - DOMAIN-SUFFIX,javbus.com
+  - DOMAIN,packages.synocommunity.com
+  - DOMAIN,api.themoviedb.org
+  - DOMAIN-SUFFIX,fanza.co.jp
+  - DOMAIN-SUFFIX,dmm.co.jp
+  - DOMAIN-SUFFIX,civitai.com

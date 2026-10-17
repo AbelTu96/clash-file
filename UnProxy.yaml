@@ -1,0 +1,8 @@
+payload:
+  - DOMAIN,tmdb.org
+  - DOMAIN,www.themoviedb.org
+  - DOMAIN-SUFFIX,dmm.co.jp
+  - DOMAIN,i1.wp.com
+  - DOMAIN,exhentai.org
+  - DOMAIN,c0.wp.com
+  - DOMAIN,api.ipify.org
