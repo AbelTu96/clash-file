@@ -15,7 +15,6 @@ payload:
   - DOMAIN-SUFFIX,u3c3.com
   - DOMAIN-SUFFIX,btsow.com
   - DOMAIN-SUFFIX,xchina.co
-  - DOMAIN-SUFFIX,bitsearch.to
   - DOMAIN-SUFFIX,solidtorrents.eu
   - DOMAIN,nyaa.si
   - DOMAIN-SUFFIX,nyaa.si
@@ -27,7 +26,7 @@ payload:
   #- DOMAIN-SUFFIX,torrentkitty.lol
   #- DOMAIN-SUFFIX,torrentkitty.best
   #- DOMAIN-SUFFIX,torrentkitty.tv
-  #- DOMAIN-SUFFIX,torrentkitty.cam
+  - DOMAIN-SUFFIX,torrentkitty.cam
   - DOMAIN-SUFFIX,bt4g.org
   - DOMAIN-SUFFIX,bt4gprx.com
 #Chaturbate
