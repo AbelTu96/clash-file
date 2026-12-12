@@ -1,6 +1,6 @@
 payload:
-  - DOMAIN-SUFFIX,everia.club
-  - DOMAIN-SUFFIX,buondua.com
+  #- DOMAIN-SUFFIX,everia.club
+  #- DOMAIN-SUFFIX,buondua.com
   #- DOMAIN-SUFFIX,xinmeitulu.com
   - DOMAIN-SUFFIX,similarsites.com
   - DOMAIN-SUFFIX,tiktok.com
